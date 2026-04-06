@@ -3,31 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baby Shower | ¡Te Esperamos!</title>
-    <meta name="description" content="Invitación especial para nuestro Baby Shower. Acompáñanos en este momento tan especial.">
-    
+    <title>Baby Reveal - ¡Es una gran sorpresa!</title>
+    <meta name="description" content="Acompáñanos a descubrir el secreto más dulce. ¡Revelación de sexo de nuestro bebé!">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    
-    <!-- Styles -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="heart pink"></div>
+            <div class="heart blue"></div>
+        </div>
+    </div>
 
-    <!-- Hero Section -->
     <header class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content" data-reveal>
-            <span class="subtitle">Baby Shower</span>
-            <h1 class="baby-name">Baby Name</h1>
-            <p class="event-date">Sábado, 15 de Mayo de 2026</p>
-            
-            <div class="countdown-container">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1510154221590-ff63e90a136f?q=80&w=2000" alt="Bebé">
+        </div>
+        <div class="hero-content">
+            <h1 class="fade-in">¡Es un secreto!</h1>
+            <p class="subtitle fade-in">Acompáñanos a descubrir la sorpresa</p>
+            <div class="countdown-container fade-in">
                 <div class="countdown-item">
                     <span id="days">00</span>
                     <label>Días</label>
@@ -45,123 +47,120 @@
                     <label>Segundos</label>
                 </div>
             </div>
-            
-            <a href="#rsvp" class="btn btn-primary">Confirmar Asistencia</a>
+            <div class="hero-footer fade-in">
+                <a href="#reveal" class="btn-primary">Ver Revelación</a>
+            </div>
         </div>
     </header>
 
-    <!-- Details Section -->
-    <section class="section details" id="details">
-        <div class="container">
-            <h2 class="section-title" data-reveal>¿Cuándo y Dónde?</h2>
-            <div class="details-grid">
-                <div class="detail-card" data-reveal="left">
-                    <i data-lucide="calendar" class="icon"></i>
-                    <h3>Fecha y Hora</h3>
-                    <p>Sábado, 15 de Mayo</p>
-                    <p>16:00 hs - 20:00 hs</p>
-                </div>
-                <div class="detail-card" data-reveal="right">
-                    <i data-lucide="map-pin" class="icon"></i>
-                    <h3>Ubicación</h3>
-                    <p>Salón de Eventos "La Paloma"</p>
-                    <p>Av. Principal 123, Ciudad</p>
-                    <a href="https://maps.google.com" target="_blank" class="btn-link">Ver en Mapa</a>
+    <main>
+        <section id="invitation" class="section invitation">
+            <div class="container">
+                <h2 class="section-title">Estás Invitado</h2>
+                <div class="invitation-card">
+                    <div class="invitation-text">
+                        <p>Tenemos una gran noticia que compartir con ustedes. El cielo se pinta de colores y nuestro corazón late con más fuerza.</p>
+                        <p>¡Te esperamos para descubrir juntos si es <strong>Niño o Niña</strong>!</p>
+                    </div>
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-calendar-heart"></i>
+                            <h3>Fecha</h3>
+                            <p>Sábado, 24 de Mayo, 2026</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <h3>Hora</h3>
+                            <p>17:00 Horas</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h3>Lugar</h3>
+                            <p>Hacienda Los Olivos, Salón Principal</p>
+                            <a href="https://maps.google.com" target="_blank" class="btn-link">Ver Mapa</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Registry Section -->
-    <section class="section registry" id="registry">
-        <div class="container">
-            <h2 class="section-title" data-reveal>Lista de Regalos</h2>
-            <p class="section-desc" data-reveal>Tu presencia es nuestro mayor regalo, pero si deseas obsequiarnos algo, aquí tienes algunas opciones:</p>
-            <div class="registry-grid">
-                <div class="registry-card" data-reveal>
-                    <div class="card-image" style="background: url('https://images.unsplash.com/photo-1513201099705-a9746e1e201f?q=80&w=2574&auto=format&fit=crop') center/cover; width: 100%; height: 180px; border-radius: 8px; margin-bottom: 20px;"></div>
-                    <h3>Lista de Regalos</h3>
-                    <p>Puedes encontrar nuestra selección de artículos necesarios para la llegada del bebé.</p>
-                    <a href="#" class="btn btn-outline" onclick="alert('Enlace a la lista de regalos'); return false;">Ver Lista</a>
-                </div>
-                <div class="registry-card" data-reveal>
-                    <div class="card-image" style="background: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2674&auto=format&fit=crop') center/cover; width: 100%; height: 180px; border-radius: 8px; margin-bottom: 20px;"></div>
-                    <h3>Mesa de Regalos - Store</h3>
-                    <a href="#" class="btn btn-outline">Ver Lista</a>
-                </div>
-                <div class="registry-card" data-reveal>
-                    <div class="card-image" style="background: url('https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=2670&auto=format&fit=crop') center/cover; width: 100%; height: 180px; border-radius: 8px; margin-bottom: 20px;"></div>
-                    <h3>Petición Especial</h3>
-                    <p>Lluvia de sobres o Pañales Etapa 2</p>
+        <section id="reveal" class="section reveal-section">
+            <div class="container">
+                <h2 class="section-title">La Gran Sorpresa</h2>
+                <div class="reveal-box-container">
+                    <div id="reveal-box" class="reveal-box">
+                        <div class="box-face box-front">?</div>
+                        <div class="box-face box-back"></div>
+                        <div class="box-face box-right"></div>
+                        <div class="box-face box-left"></div>
+                        <div class="box-face box-top"></div>
+                        <div class="box-face box-bottom"></div>
+                    </div>
+                    <div id="reveal-result" class="reveal-result hidden">
+                        <h3 class="reveal-text">¡ES UN NIÑO!</h3>
+                        <p class="baby-name">MATEO</p>
+                    </div>
+                    <button id="btn-reveal" class="btn-reveal">Abrir Caja</button>
+                    <p class="hint">Haz clic para descubrir el secreto</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Program & Dress Code -->
-    <section class="section program-dress" id="program">
-        <div class="container grid-2">
-            <div class="program-card card-glass" data-reveal="left">
-                <h2 class="section-subtitle">Cronograma</h2>
-                <ul class="timeline">
-                    <li><span class="time">16:00</span> <span class="desc">Bienvenida</span></li>
-                    <li><span class="time">17:00</span> <span class="desc">Merienda y Pastel</span></li>
-                    <li><span class="time">18:30</span> <span class="desc">Apertura de Regalos</span></li>
-                    <li><span class="time">19:30</span> <span class="desc">Juegos y Diversión</span></li>
-                </ul>
+        <section id="dress-code" class="section dress-code">
+            <div class="container">
+                <h2 class="section-title">Dress Code</h2>
+                <p>¡Ayúdanos a pintar la fiesta de alegría!</p>
+                <div class="code-options">
+                    <div class="option blue">
+                        <i class="fa-solid fa-shirt"></i>
+                        <p>Viste de <strong>Azul</strong> si crees que es Niño</p>
+                    </div>
+                    <div class="option pink">
+                        <i class="fa-solid fa-person-dress"></i>
+                        <p>Viste de <strong>Rosa</strong> si crees que es Niña</p>
+                    </div>
+                </div>
             </div>
-            <div class="dress-card card-glass" data-reveal="right">
-                <h2 class="section-subtitle">Vestimenta</h2>
-                <i data-lucide="shirt" class="icon large"></i>
-                <h3>Semi-Formal</h3>
-                <p>Tonos tierra, pasteles y neutros.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- RSVP Section -->
-    <section class="section rsvp" id="rsvp">
-        <div class="container">
-            <div class="rsvp-card" data-reveal>
+        <section id="gifts" class="section gifts">
+            <div class="container">
+                <h2 class="section-title">Sugerencia de Regalos</h2>
+                <p>Tu presencia es nuestro mejor regalo, pero si deseas obsequiarnos algo, aquí tienes algunas sugerencias:</p>
+                <div class="gift-cards">
+                    <div class="gift-card">
+                        <i class="fa-solid fa-baby-carriage"></i>
+                        <h3>Baby Registry</h3>
+                        <p>Amazon Baby Registry</p>
+                        <a href="#" class="btn-outline">Ver Lista</a>
+                    </div>
+                    <div class="gift-card">
+                        <i class="fa-solid fa-gift"></i>
+                        <h3>Lluvia de Sobres</h3>
+                        <p>Contaremos con un cofre en la recepción</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rsvp" class="section rsvp">
+            <div class="container">
                 <h2 class="section-title">Confirma tu Asistencia</h2>
-                <p>Por favor, confirma antes del 5 de Mayo.</p>
-                <form id="rsvp-form" class="rsvp-form">
-                    <div class="form-group">
-                        <label for="name">Nombre Completo</label>
-                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
-                    </div>
-                    <div class="form-group">
-                        <label for="guests">Número de acompañantes</label>
-                        <select id="guests" name="guests">
-                            <option value="0">Solo yo</option>
-                            <option value="1">1 Acompañante</option>
-                            <option value="2">2 Acompañantes</option>
-                            <option value="3">3 Acompañantes</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mensaje para Papá y Mamá (Opcional)</label>
-                        <textarea id="message" name="message" placeholder="¡Deja un mensaje especial!"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Enviar Confirmación</button>
-                </form>
-                <div id="rsvp-status" class="status-msg"></div>
+                <p>Por favor, confírmanos antes del 10 de Mayo</p>
+                <a href="https://wa.me/1234567890?text=Hola! Confirmo mi asistencia al baby reveal. Somos [X] personas." class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Confirmar vía WhatsApp
+                </a>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <p>¡Gracias por ser parte de este hermoso momento!</p>
-        <p>&copy; 2026 Baby Name's Shower</p>
-        <p class="powered-by">Desarrollado con ❤️ por <a href="https://voccel.com" target="_blank">Voccel Studio</a></p>
+        <p>Con amor, <br> Papá y Mamá</p>
+        <div class="credits">
+            <p>Página creada por <strong>VOCCEL Studio</strong></p>
+        </div>
     </footer>
 
-    <!-- Scripts -->
-    <script src="main.js"></script>
-    <script>
-        // Init Lucide
-        lucide.createIcons();
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
