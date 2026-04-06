@@ -235,6 +235,10 @@ img {
 /* -------------------------------------------------------------------------- */
 /*                                Details                                     */
 /* -------------------------------------------------------------------------- */
+.details {
+    background: linear-gradient(rgba(253, 250, 247, 0.9), rgba(253, 250, 247, 0.9)), url('https://images.unsplash.com/photo-1544126592-807daa2b565b?q=80&w=2670&auto=format&fit=crop') center/cover fixed;
+}
+
 .details-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -392,6 +396,10 @@ img {
     height: 64px;
     margin: 0 auto 24px;
 }
+.rsvp {
+    background: linear-gradient(rgba(168, 213, 186, 0.2), rgba(168, 213, 186, 0.2)), url('https://images.unsplash.com/photo-1510731745340-d2c39bf502ff?q=80&w=2670&auto=format&fit=crop') center/cover fixed;
+}
+
 .rsvp-card {
     max-width: 600px;
     margin: 0 auto;
